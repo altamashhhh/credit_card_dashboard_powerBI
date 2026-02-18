@@ -30,6 +30,7 @@ The goal of this project is to transform raw transactional data into actionable 
 
 ## 📂 Project Structure
 
+```bash
 credit_card_dashboard_powerBI
 │
 ├── credit_card.csv
@@ -40,7 +41,7 @@ credit_card_dashboard_powerBI
 ├── Credit Card Financial Dashboard - Customer.pdf
 ├── Credit Card Financial Dashboard - Transaction.pdf
 └── README.md
-
+```
 ---
 
 ## 📊 Dashboard Features
