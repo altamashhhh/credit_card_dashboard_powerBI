@@ -1,36 +1,36 @@
-💳 Credit Card Financial Dashboard (Power BI Project)
-📌 Project Overview
+# 💳 Credit Card Financial Dashboard (Power BI Project)
 
-This project presents an interactive Credit Card Financial Dashboard built using Power BI to analyze customer behavior, transaction trends, revenue patterns, and financial KPIs.
+## 📌 Project Overview
+
+This project presents an interactive **Credit Card Financial Dashboard** built using **Power BI** to analyze customer behavior, transaction trends, revenue patterns, and financial KPIs.
 
 The goal of this project is to transform raw transactional data into actionable business insights using data modeling, SQL queries, and interactive visualizations.
 
-🎯 Business Objective
+---
 
-Analyze credit card transaction trends
+## 🎯 Business Objective
 
-Monitor revenue and interest earnings
+- Analyze credit card transaction trends  
+- Monitor revenue and interest earnings  
+- Understand customer demographics  
+- Identify high-performing customer segments  
+- Track transaction behavior across states & card types  
 
-Understand customer demographics
+---
 
-Identify high-performing customer segments
+## 🛠 Tech Stack
 
-Track transaction behavior across states & card types
+- **Power BI Desktop** – Dashboard creation & visualization  
+- **SQL** – Data extraction & transformation  
+- **CSV Dataset** – Credit card transaction & customer data  
+- **DAX** – Calculated measures & KPIs  
+- **Data Modeling** – Relationship building between tables  
 
-🛠 Tech Stack
+---
 
-Power BI Desktop – Dashboard creation & visualization
+## 📂 Project Structure
 
-SQL – Data extraction & transformation
-
-CSV Dataset – Credit card transaction & customer data
-
-DAX – Calculated measures & KPIs
-
-Data Modeling – Relationship building between tables
-
-📂 Project Structure
-📁 credit_card_dashboard_powerBI
+credit_card_dashboard_powerBI
 │
 ├── credit_card.csv
 ├── customer.csv
@@ -41,78 +41,69 @@ Data Modeling – Relationship building between tables
 ├── Credit Card Financial Dashboard - Transaction.pdf
 └── README.md
 
-📊 Dashboard Features
-🔹 Transaction Dashboard
+---
 
-Total Revenue
+## 📊 Dashboard Features
 
-Total Interest Earned
+### 🔹 Transaction Dashboard
 
-Transaction Amount & Count
+- Total Revenue  
+- Total Interest Earned  
+- Transaction Amount & Count  
+- Week-on-Week Analysis  
+- Card Type Performance  
+- State-wise Revenue Distribution  
 
-Week-on-Week Analysis
+### 🔹 Customer Dashboard
 
-Card Type Performance
+- Customer Segmentation (Gender, Age, Income Group)  
+- Revenue by Customer Category  
+- Credit Card Usage Patterns  
+- High-value Customer Identification  
 
-State-wise Revenue Distribution
+---
 
-🔹 Customer Dashboard
+## 🧠 Data Processing Steps
 
-Customer Segmentation (Gender, Age, Income Group)
+1. Imported raw CSV files into SQL database  
+2. Performed data cleaning & transformation  
+3. Wrote SQL queries to structure financial metrics  
+4. Loaded processed data into Power BI  
+5. Built data model with relationships  
+6. Created DAX measures for KPIs  
+7. Designed interactive dashboards  
 
-Revenue by Customer Category
+---
 
-Credit Card Usage Patterns
+## 📈 Key Insights
 
-High-value Customer Identification
+- Certain card types generate higher revenue contribution  
+- Revenue peaks during specific transaction periods  
+- High-income customer segments contribute significantly to interest earnings  
+- Geographic regions show varying transaction patterns  
 
-🧠 Data Processing Steps
+---
 
-Imported raw CSV files into SQL database
+## 🚀 Key Learnings
 
-Performed data cleaning & transformation
+- Practical implementation of SQL for business analytics  
+- Hands-on experience in Power BI dashboard development  
+- KPI creation using DAX measures  
+- Data modeling & relationship management  
+- Translating business problems into visual insights  
 
-Wrote SQL queries to structure financial metrics
+---
 
-Loaded processed data into Power BI
-
-Built data model with relationships
-
-Created DAX measures for KPIs
-
-Designed interactive dashboards
-
-📈 Key Insights
-
-Certain card types generate higher revenue contribution
-
-Revenue peaks during specific transaction periods
-
-High-income customer segments contribute significantly to interest earnings
-
-Geographic regions show varying transaction patterns
-
-🚀 Key Learnings
-
-Practical implementation of SQL for business analytics
-
-Hands-on experience in Power BI dashboard development
-
-KPI creation using DAX measures
-
-Data modeling & relationship management
-
-Translating business problems into visual insights
-
-📷 Dashboard Preview
+## 📷 Dashboard Preview
 
 Dashboard previews are available in:
 
-Credit Card Financial Dashboard - Customer.pdf
+- `Credit Card Financial Dashboard - Customer.pdf`
+- `Credit Card Financial Dashboard - Transaction.pdf`
 
-Credit Card Financial Dashboard - Transaction.pdf
+---
 
-👨‍💻 Author
+## 👨‍💻 Author
 
-Altamash Ansari
-Aspiring Data Analyst / ML Engineer
+**Altamash Ansari**  
+Aspiring Data Analyst | Business Intelligence Enthusiast
